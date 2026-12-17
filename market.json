@@ -1,0 +1,4290 @@
+{
+  "languages": [
+    {
+      "value": "fr_fr",
+      "label": "Français"
+    },
+    {
+      "value": "en_us",
+      "label": "Anglais"
+    },
+    {
+      "value": "zh_cn",
+      "label": "Chinois simplifié"
+    }
+  ],
+  "packages": [
+    {
+      "title": "Serveur Docker Squad",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Utilisez l’image Docker officielle de Squad pour démarrer rapidement votre serveur !",
+      "image": "http://mcsmanager.com/package-images/squad.jpg",
+      "gameType": "Squad",
+      "category": "Dernière version",
+      "runtime": "Linux",
+      "hardware": "Plateforme Intel Core, mémoire vive de 8 Go ou plus",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./SquadGameServer.sh",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 403240 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Squad"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:7787/udp",
+            "{mcsm_port2}:15000/udp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.4 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[NeoForge] Minecraft 1.21.4",
+      "category": "mc-neoforge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.4.161/neoforge-21.4.161-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-21.4.161-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.4 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[NeoForge] Minecraft 1.21.4",
+      "category": "mc-neoforge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.4.161/neoforge-21.4.161-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-21.4.161-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.8 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[NeoForge] Minecraft 1.21.8",
+      "category": "mc-neoforge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.8.57/neoforge-21.8.57-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-21.8.57-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.8 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[NeoForge] Minecraft 1.21.8",
+      "category": "mc-neoforge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.8.57/neoforge-21.8.57-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-21.8.57-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.10 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[NeoForge] Minecraft 1.21.10",
+      "category": "mc-neoforge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.10.64/neoforge-21.10.64-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-21.10.64-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.10 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[NeoForge] Minecraft 1.21.10",
+      "category": "mc-neoforge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.10.64/neoforge-21.10.64-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-21.10.64-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.11 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[NeoForge] Minecraft 1.21.11",
+      "category": "mc-neoforge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.11.48/neoforge-21.11.48-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-21.11.48-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.11 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[NeoForge] Minecraft 1.21.11",
+      "category": "mc-neoforge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.11.48/neoforge-21.11.48-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-21.11.48-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.1.2 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[NeoForge] Minecraft 26.1.2",
+      "category": "mc-neoforge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.122/neoforge-26.1.2.122-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-26.1.2.122-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.1.2 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[NeoForge] Minecraft 26.1.2",
+      "category": "mc-neoforge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.122/neoforge-26.1.2.122-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-26.1.2.122-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.2 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[NeoForge] Minecraft 26.2",
+      "category": "mc-neoforge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.2.0.93/neoforge-26.2.0.93-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-26.2.0.93-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.2 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[NeoForge] Minecraft 26.2",
+      "category": "mc-neoforge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.2.0.93/neoforge-26.2.0.93-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-26.2.0.93-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.3 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[NeoForge] Minecraft 26.3",
+      "category": "mc-neoforge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.95/neoforge-26.3.0.95-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-26.3.0.95-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.3 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[NeoForge] Minecraft 26.3",
+      "category": "mc-neoforge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.95/neoforge-26.3.0.95-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-26.3.0.95-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.20.1 avec Forge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[Forge] Minecraft 1.20.1",
+      "category": "mc-forge",
+      "runtime": "Java 17+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:17-jdk",
+        "updateCommandImage": "eclipse-temurin:17-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.20.1-47.4.28-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.20.1 avec Forge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[Forge] Minecraft 1.20.1",
+      "category": "mc-forge",
+      "runtime": "Java 17+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:17-jdk",
+        "updateCommandImage": "eclipse-temurin:17-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.20.1-47.4.28-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.1 avec Forge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[Forge] Minecraft 1.21.1",
+      "category": "mc-forge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.1-52.1.20/forge-1.21.1-52.1.20-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.21.1-52.1.20-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.1 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[NeoForge] Minecraft 1.21.1",
+      "category": "mc-neoforge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.264/neoforge-21.1.264-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-21.1.264-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.1 avec Forge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[Forge] Minecraft 1.21.1",
+      "category": "mc-forge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.1-52.1.20/forge-1.21.1-52.1.20-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.21.1-52.1.20-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.3 avec Fabric : installation rapide du serveur et prise en charge des mods.",
+      "title": "[FabricMC] Minecraft 26.3",
+      "category": "mc-fabric",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "5MB",
+      "remark": "Minecraft Fabric",
+      "targetLink": "https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.2/fabric-installer-1.1.2.jar",
+      "author": "fabricmc.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/fabric",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar fabric-server-launch.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar fabric-installer-1.1.2.jar server -mcversion 26.3 -downloadMinecraft -noprofile",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.1.2 avec Fabric : installation rapide du serveur et prise en charge des mods.",
+      "title": "[FabricMC] Minecraft 26.1.2",
+      "category": "mc-fabric",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "5MB",
+      "remark": "Minecraft Fabric",
+      "targetLink": "https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.2/fabric-installer-1.1.2.jar",
+      "author": "fabricmc.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/fabric",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar fabric-server-launch.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar fabric-installer-1.1.2.jar server -mcversion 26.1.2 -downloadMinecraft -noprofile",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.8 avec Folia : installation rapide du serveur et prise en charge des plugins.",
+      "title": "[Folia] Minecraft 1.21.8",
+      "category": "mc-folia",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "51MB",
+      "remark": "Minecraft Folia",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/233843cfd5001b6f658fcab549178d694cc37f0277d004ea295de0a94c57278f/folia-1.21.8-6.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/folia",
+        "startCommand": "java -Xms4096M -Xmx4096M -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+PerfDisableSharedMem -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1HeapRegionSize=8M -XX:G1HeapWastePercent=5 -XX:G1MaxNewSizePercent=40 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1NewSizePercent=30 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -XX:MaxGCPauseMillis=200 -XX:MaxTenuringThreshold=1 -XX:SurvivorRatio=32 -jar folia-1.21.8-6.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.11 avec Folia : installation rapide du serveur et prise en charge des plugins.",
+      "title": "[Folia] Minecraft 1.21.11",
+      "category": "mc-folia",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "53MB",
+      "remark": "Minecraft Folia",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/f52c408490a0225611e67907a3ca19f7e6da2c6bc899e715d5f46844e7103c39/folia-1.21.11-14.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/folia",
+        "startCommand": "java -Xms4096M -Xmx4096M -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+PerfDisableSharedMem -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1HeapRegionSize=8M -XX:G1HeapWastePercent=5 -XX:G1MaxNewSizePercent=40 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1NewSizePercent=30 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -XX:MaxGCPauseMillis=200 -XX:MaxTenuringThreshold=1 -XX:SurvivorRatio=32 -jar folia-1.21.11-14.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.1.2 avec Folia : installation rapide du serveur et prise en charge des plugins.",
+      "title": "[Folia] Minecraft 26.1.2",
+      "category": "mc-folia",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "51MB",
+      "remark": "Minecraft Folia",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/607afd1c3320008e1ffd2eaee6780ace4419d5f8c527b75e79f259be79ebf57b/folia-26.1.2-8.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/folia",
+        "startCommand": "java -Xms4096M -Xmx4096M -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+PerfDisableSharedMem -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1HeapRegionSize=8M -XX:G1HeapWastePercent=5 -XX:G1MaxNewSizePercent=40 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1NewSizePercent=30 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -XX:MaxGCPauseMillis=200 -XX:MaxTenuringThreshold=1 -XX:SurvivorRatio=32 -jar folia-26.1.2-8.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.2 avec Folia : installation rapide du serveur et prise en charge des plugins.",
+      "title": "[Folia] Minecraft 26.2",
+      "category": "mc-folia",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "62MB",
+      "remark": "Minecraft Folia",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/128a634192261cd38bb4a5dc54075018a0f896fd6c6f529e37dca6e99e32b3b3/folia-26.2-7.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/folia",
+        "startCommand": "java -Xms4096M -Xmx4096M -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+PerfDisableSharedMem -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1HeapRegionSize=8M -XX:G1HeapWastePercent=5 -XX:G1MaxNewSizePercent=40 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1NewSizePercent=30 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -XX:MaxGCPauseMillis=200 -XX:MaxTenuringThreshold=1 -XX:SurvivorRatio=32 -jar folia-26.2-7.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Installation standard officielle du serveur Minecraft Vanilla 1.21.1, sans prise en charge des mods ni des plugins.",
+      "title": "[Vanilla] Minecraft 1.21.1",
+      "category": "mc-vanilla",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 2G+",
+      "size": "49MB",
+      "remark": "Minecraft Java",
+      "targetLink": "https://piston-data.mojang.com/v1/objects/59353fb40c36d304f2035d51e7d6e6baa98dc05c/server.jar",
+      "author": "Mojang Studios",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java",
+        "startCommand": "java -Xms2048M -Xmx2048M -jar server.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Installation standard officielle du serveur Minecraft Vanilla 1.21.4, sans prise en charge des mods ni des plugins.",
+      "title": "[Vanilla] Minecraft 1.21.4",
+      "category": "mc-vanilla",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 2G+",
+      "size": "54MB",
+      "remark": "Minecraft Java",
+      "targetLink": "https://piston-data.mojang.com/v1/objects/4707d00eb834b446575d89a61a11b5d548d8c001/server.jar",
+      "author": "Mojang Studios",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java",
+        "startCommand": "java -Xms2048M -Xmx2048M -jar server.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Installation standard officielle du serveur Minecraft Vanilla 1.21.8, sans prise en charge des mods ni des plugins.",
+      "title": "[Vanilla] Minecraft 1.21.8",
+      "category": "mc-vanilla",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 2G+",
+      "size": "55MB",
+      "remark": "Minecraft Java",
+      "targetLink": "https://piston-data.mojang.com/v1/objects/6bce4ef400e4efaa63a13d5e6f6b500be969ef81/server.jar",
+      "author": "Mojang Studios",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java",
+        "startCommand": "java -Xms2048M -Xmx2048M -jar server.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Installation standard officielle du serveur Minecraft Vanilla 1.21.10, sans prise en charge des mods ni des plugins.",
+      "title": "[Vanilla] Minecraft 1.21.10",
+      "category": "mc-vanilla",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 2G+",
+      "size": "56MB",
+      "remark": "Minecraft Java",
+      "targetLink": "https://piston-data.mojang.com/v1/objects/95495a7f485eedd84ce928cef5e223b757d2f764/server.jar",
+      "author": "Mojang Studios",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java",
+        "startCommand": "java -Xms2048M -Xmx2048M -jar server.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Installation standard officielle du serveur Minecraft Vanilla 1.21.11, sans prise en charge des mods ni des plugins.",
+      "title": "[Vanilla] Minecraft 1.21.11",
+      "category": "mc-vanilla",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 2G+",
+      "size": "54MB",
+      "remark": "Minecraft Java",
+      "targetLink": "https://piston-data.mojang.com/v1/objects/64bb6d763bed0a9f1d632ec347938594144943ed/server.jar",
+      "author": "Mojang Studios",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java",
+        "startCommand": "java -Xms2048M -Xmx2048M -jar server.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Installation standard officielle du serveur Minecraft Vanilla 26.1.2, sans prise en charge des mods ni des plugins.",
+      "title": "[Vanilla] Minecraft 26.1.2",
+      "category": "mc-vanilla",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 2G+",
+      "size": "58MB",
+      "remark": "Minecraft Java",
+      "targetLink": "https://piston-data.mojang.com/v1/objects/97ccd4c0ed3f81bbb7bfacddd1090b0c56f9bc51/server.jar",
+      "author": "Mojang Studios",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java",
+        "startCommand": "java -Xms2048M -Xmx2048M -jar server.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Installation standard officielle du serveur Minecraft Vanilla 26.2, sans prise en charge des mods ni des plugins.",
+      "title": "[Vanilla] Minecraft 26.2",
+      "category": "mc-vanilla",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 2G+",
+      "size": "58MB",
+      "remark": "Minecraft Java",
+      "targetLink": "https://piston-data.mojang.com/v1/objects/823e2250d24b3ddac457a60c92a6a941943fcd6a/server.jar",
+      "author": "Mojang Studios",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java",
+        "startCommand": "java -Xms2048M -Xmx2048M -jar server.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Installation standard officielle du serveur Minecraft Vanilla 26.3, sans prise en charge des mods ni des plugins.",
+      "title": "[Vanilla] Minecraft 26.3",
+      "category": "mc-vanilla",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 2G+",
+      "size": "59MB",
+      "remark": "Minecraft Java",
+      "targetLink": "https://piston-data.mojang.com/v1/objects/33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c/server.jar",
+      "author": "Mojang Studios",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java",
+        "startCommand": "java -Xms2048M -Xmx2048M -jar server.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.1 avec Fabric : installation rapide du serveur et prise en charge des mods.",
+      "title": "[FabricMC] Minecraft 1.21.1",
+      "category": "mc-fabric",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "5MB",
+      "remark": "Minecraft Fabric",
+      "targetLink": "https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.2/fabric-installer-1.1.2.jar",
+      "author": "fabricmc.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/fabric",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar fabric-server-launch.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar fabric-installer-1.1.2.jar server -mcversion 1.21.1 -downloadMinecraft -noprofile",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.4 avec Fabric : installation rapide du serveur et prise en charge des mods.",
+      "title": "[FabricMC] Minecraft 1.21.4",
+      "category": "mc-fabric",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "5MB",
+      "remark": "Minecraft Fabric",
+      "targetLink": "https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.2/fabric-installer-1.1.2.jar",
+      "author": "fabricmc.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/fabric",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar fabric-server-launch.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar fabric-installer-1.1.2.jar server -mcversion 1.21.4 -downloadMinecraft -noprofile",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.8 avec Fabric : installation rapide du serveur et prise en charge des mods.",
+      "title": "[FabricMC] Minecraft 1.21.8",
+      "category": "mc-fabric",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "5MB",
+      "remark": "Minecraft Fabric",
+      "targetLink": "https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.2/fabric-installer-1.1.2.jar",
+      "author": "fabricmc.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/fabric",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar fabric-server-launch.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar fabric-installer-1.1.2.jar server -mcversion 1.21.8 -downloadMinecraft -noprofile",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.10 avec Fabric : installation rapide du serveur et prise en charge des mods.",
+      "title": "[FabricMC] Minecraft 1.21.10",
+      "category": "mc-fabric",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "5MB",
+      "remark": "Minecraft Fabric",
+      "targetLink": "https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.2/fabric-installer-1.1.2.jar",
+      "author": "fabricmc.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/fabric",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar fabric-server-launch.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar fabric-installer-1.1.2.jar server -mcversion 1.21.10 -downloadMinecraft -noprofile",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.11 avec Fabric : installation rapide du serveur et prise en charge des mods.",
+      "title": "[FabricMC] Minecraft 1.21.11",
+      "category": "mc-fabric",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "5MB",
+      "remark": "Minecraft Fabric",
+      "targetLink": "https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.2/fabric-installer-1.1.2.jar",
+      "author": "fabricmc.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/fabric",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar fabric-server-launch.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar fabric-installer-1.1.2.jar server -mcversion 1.21.11 -downloadMinecraft -noprofile",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.2 avec Fabric : installation rapide du serveur et prise en charge des mods.",
+      "title": "[FabricMC] Minecraft 26.2",
+      "category": "mc-fabric",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "5MB",
+      "remark": "Minecraft Fabric",
+      "targetLink": "https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.2/fabric-installer-1.1.2.jar",
+      "author": "fabricmc.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/fabric",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar fabric-server-launch.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar fabric-installer-1.1.2.jar server -mcversion 26.2 -downloadMinecraft -noprofile",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.4 avec Forge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[Forge] Minecraft 1.21.4",
+      "category": "mc-forge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.4-54.1.22/forge-1.21.4-54.1.22-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.21.4-54.1.22-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.1 avec NeoForge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[NeoForge] Minecraft 1.21.1",
+      "category": "mc-neoforge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft NeoForge",
+      "targetLink": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.264/neoforge-21.1.264-installer.jar",
+      "author": "neoforged.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/neoforge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar neoforge-21.1.264-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.8 avec Forge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[Forge] Minecraft 1.21.8",
+      "category": "mc-forge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.8-58.1.26/forge-1.21.8-58.1.26-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.21.8-58.1.26-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 1.21.8 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 1.21.8",
+      "category": "mc-paper",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "50MB",
+      "remark": "Minecraft Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/8de7c52c3b02403503d16fac58003f1efef7dd7a0256786843927fa92ee57f1e/paper-1.21.8-60.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-1.21.8-60.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 1.21.10 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 1.21.10",
+      "category": "mc-paper",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "52MB",
+      "remark": "Minecraft Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/158703f75a26f842ea656b3dc6d75bf3d1ec176b97a2c36384d0b80b3871af53/paper-1.21.10-130.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-1.21.10-130.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 1.21.11 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 1.21.11",
+      "category": "mc-paper",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "52MB",
+      "remark": "Minecraft Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/5ffef465eeeb5f2a3c23a24419d97c51afd7dbb4923ff42df9a3f58bba1ccfba/paper-1.21.11-132.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-1.21.11-132.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 26.1.2 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 26.1.2",
+      "category": "mc-paper",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "50MB",
+      "remark": "Minecraft Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/1d70b1dab9cf4a6de615209a536f3a45a2186240253c428213ce2188ab95e5f7/paper-26.1.2-74.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-26.1.2-74.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 26.2 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 26.2",
+      "category": "mc-paper",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "62MB",
+      "remark": "Minecraft Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/3cce0a4922baf79bd8e1275ee5ff9f073f24675770e09b0d4be9442d513e7a6b/paper-26.2-134.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-26.2-134.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 26.3 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 26.3",
+      "category": "mc-paper",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "53MB",
+      "remark": "Minecraft Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/f3a5953094696578193b38fa2831e86db254dfbf4817b1ac6cfca55a2d18ca94/paper-26.3-211.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-26.3-211.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "Serveur Docker ARK: Survival Evolved",
+      "title-zh": "Serveur Docker ARK: Survival Evolved",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Utilise l’image Docker steam-game-runtime et SteamCMD pour exécuter ARK: Survival Evolved serveur dédié.",
+      "description-zh": "Utilisez l’image Docker steam-game-runtime et SteamCMD pour exécuter un serveur dédié ARK: Survival Evolved.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "ARK: Survival Evolved",
+      "category": "Dernière version",
+      "runtime": "Linux",
+      "hardware": "Mémoire vive 8G+",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./ShooterGame/Binaries/Linux/ShooterGameServer Ragnarok?listen?Port=7777?QueryPort=27015?MaxPlayers=120?bRawSockets?AllowCrateSpawnsOnTopOfStructures=True -UseBattlEye -nosteamclient -game -server -log",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 376030 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "ARK"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:7777/udp",
+            "{mcsm_port2}:7778/udp",
+            "{mcsm_port3}:27015/udp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "Serveur Docker Left 4 Dead 2",
+      "title-zh": "Serveur Docker Left 4 Dead 2",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Utilise l’image Docker steam-game-runtime et SteamCMD pour exécuter Left 4 Dead 2 serveur dédié.",
+      "description-zh": "Utilisez l’image Docker steam-game-runtime et SteamCMD pour exécuter un serveur dédié Left 4 Dead 2.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "Left 4 Dead 2",
+      "category": "Dernière version",
+      "runtime": "Linux",
+      "hardware": "Mémoire vive 4G+",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./srcds_run -game left4dead2 -port 27015 +maxplayers 8 +map c1m4_atrium",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 222860 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Left 4 Dead 2"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:27015/udp",
+            "{mcsm_port2}:27015/tcp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "Serveur Docker 7 Days to Die",
+      "title-zh": "Serveur Docker 7 Days to Die",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Utilise l’image Docker steam-game-runtime et SteamCMD pour exécuter 7 Days to Die serveur dédié.",
+      "description-zh": "Utilisez l’image Docker steam-game-runtime et SteamCMD pour exécuter un serveur dédié 7 Days to Die.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "7 Days to Die",
+      "category": "Dernière version",
+      "runtime": "Linux",
+      "hardware": "Mémoire vive 12G+",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./startserver.sh -configfile=serverconfig.xml",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 294420 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "7 Days to Die"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:26900/udp",
+            "{mcsm_port2}:26900/tcp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "Serveur Docker Satisfactory",
+      "title-zh": "Serveur Docker Satisfactory",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Utilise l’image Docker steam-game-runtime et SteamCMD pour exécuter Satisfactory serveur dédié.",
+      "description-zh": "Utilisez l’image Docker steam-game-runtime et SteamCMD pour exécuter un serveur dédié Satisfactory.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "Satisfactory",
+      "category": "Dernière version",
+      "runtime": "Linux",
+      "hardware": "Mémoire vive 8G+",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./FactoryServer.sh",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 1690800 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Satisfactory"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:7777/tcp",
+            "{mcsm_port2}:7777/udp",
+            "{mcsm_port3}:8888/tcp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "Project Zomboid",
+      "title-zh": "Project Zomboid",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Utilise l’image Docker steam-game-runtime et SteamCMD pour exécuter Project Zomboid serveur dédié.",
+      "description-zh": "Utilisez l’image Docker steam-game-runtime et SteamCMD pour exécuter un serveur dédié Project Zomboid.",
+      "image": "http://mcsmanager.com/package-images/pz.jpg",
+      "gameType": "Zombie Survival",
+      "category": "Dernière version",
+      "runtime": "Linux",
+      "hardware": "Mémoire vive 8G+",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./start-server.sh",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 380870 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Project Zomboid"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:16261/udp",
+            "{mcsm_port2}:16262/udp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "Palworld — serveur",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Utilise l’image Docker steam-game-runtime et SteamCMD pour exécuter Palworld serveur dédié.",
+      "image": "http://mcsmanager.com/package-images/pal.webp",
+      "gameType": "Palworld",
+      "category": "Dernière version",
+      "runtime": "Linux",
+      "hardware": "Mémoire vive 8G+",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./PalServer.sh -port=8211 -useperfthreads -NoAsyncLoadingThread -UseMultithreadForDS",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 2394010 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Palworld"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:8211/udp",
+            "{mcsm_port2}:25575/tcp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "Terraria — serveur",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Utilise l’image Docker steam-game-runtime et SteamCMD pour exécuter Terraria serveur dédié.",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg?t=1666290860",
+      "gameType": "Terraria",
+      "category": "Dernière version",
+      "runtime": "Linux",
+      "hardware": "Mémoire vive 8G+",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./TerrariaServer.bin.x86_64 -port 7777 -autocreate 2 -worldname world1",
+        "stopCommand": "exit",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 105600 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/terraria",
+        "tag": [
+          "terraria"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:7777/tcp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "Hytale",
+      "description": "Utilisez l’image Docker Eclipse Temurin Java pour exécuter un serveur dédié Hytale.",
+      "title": "Serveur Docker Hytale",
+      "category": "hytale",
+      "runtime": "Linux",
+      "hardware": "Mémoire vive 4G+",
+      "targetLink": "https://github.com/SkyKingPX/Hytale-Server-Installer/releases/download/1.0.0/hytale-server-installer-linux-mcsm.zip",
+      "author": "SkyKing_PX",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "type": "hytale",
+        "startCommand": "java -Xms2G -Xmx4G -XX:AOTCache=HytaleServer.aot -jar HytaleServer.jar --assets Assets.zip",
+        "stopCommand": "stop",
+        "updateCommand": "./hytale-server-installer-linux",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "processType": "docker",
+        "docker": {
+          "image": "eclipse-temurin:25-jdk",
+          "updateCommandImage": "eclipse-temurin:25-jdk",
+          "ports": [
+            "{mcsm_port1}:5520/udp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "Serveur Docker Factorio",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Utilise l’image Docker steam-game-runtime et SteamCMD pour exécuter Factorio serveur dédié.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "Factorio",
+      "category": "Dernière version",
+      "runtime": "Linux",
+      "hardware": "X86_64、Mémoire vive 4G+",
+      "size": "",
+      "targetLink": "",
+      "author": "TPing",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./bin/x64/factorio --start-server-load-latest",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 427520 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Factorio"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:34197/udp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "Serveur Docker Rust",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Utilise l’image Docker steam-game-runtime et SteamCMD pour exécuter Rust serveur dédié.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "Rust",
+      "category": "Dernière version",
+      "runtime": "Linux",
+      "hardware": "",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Utilisation commerciale autorisée",
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./RustDedicated -batchmode -nographics +server.port 28015 +rcon.port 28016",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 258550 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Rust"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:28015/udp",
+            "{mcsm_port2}:28016/udp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.4 avec Forge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[Forge] Minecraft 1.21.4",
+      "category": "mc-forge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.4-54.1.22/forge-1.21.4-54.1.22-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.21.4-54.1.22-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 1.21.4 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 1.21.4",
+      "category": "mc-paper",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "49MB",
+      "remark": "Minecraft Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/5ee4f542f628a14c644410b08c94ea42e772ef4d29fe92973636b6813d4eaffc/paper-1.21.4-232.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-1.21.4-232.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 1.21.1 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 1.21.1",
+      "category": "mc-paper",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "47MB",
+      "remark": "Minecraft Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/39bd8c00b9e18de91dcabd3cc3dcfa5328685a53b7187a2f63280c22e2d287b9/paper-1.21.1-133.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-1.21.1-133.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "EndStone MC — serveur",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Installation en un clic d’un serveur EndStone MC sous Linux avec l’image Docker officielle.",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "category": "Dernière version",
+      "runtime": "Ubuntu/Centos LTS",
+      "hardware": "Mémoire vive 2G+",
+      "size": "",
+      "targetLink": "",
+      "author": "EndStone",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "endstone -y -s .",
+        "stopCommand": "stop",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "minecraft/bedrock",
+        "tag": [
+          "bedrock"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "updateCommand": "",
+        "docker": {
+          "image": "endstone/endstone:latest",
+          "containerName": "endstone-server",
+          "ports": [
+            "{mcsm_port1}:19132/udp"
+          ],
+          "extraVolumes": [],
+          "workingDir": "",
+          "env": [],
+          "changeWorkdir": true
+        }
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.10 avec Forge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[Forge] Minecraft 1.21.10",
+      "category": "mc-forge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.10-60.1.18/forge-1.21.10-60.1.18-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.21.10-60.1.18-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.8 avec Forge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[Forge] Minecraft 1.21.8",
+      "category": "mc-forge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.8-58.1.26/forge-1.21.8-58.1.26-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.21.8-58.1.26-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.3 avec Purpur : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PurpurMC] Minecraft 26.3",
+      "category": "mc-purpur",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "55MB",
+      "remark": "Minecraft Purpur",
+      "targetLink": "https://api.purpurmc.org/v2/purpur/26.3/2654/download?file=purpur-26.3-2654.jar",
+      "author": "purpurmc.org",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/purpur",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar download nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.10 avec Forge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[Forge] Minecraft 1.21.10",
+      "category": "mc-forge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.10-60.1.18/forge-1.21.10-60.1.18-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.21.10-60.1.18-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.11 avec Forge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[Forge] Minecraft 1.21.11",
+      "category": "mc-forge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.11-61.2.4/forge-1.21.11-61.2.4-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.21.11-61.2.4-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.11 avec Forge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[Forge] Minecraft 1.21.11",
+      "category": "mc-forge",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.11-61.2.4/forge-1.21.11-61.2.4-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.21.11-61.2.4-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.1.2 avec Forge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[Forge] Minecraft 26.1.2",
+      "category": "mc-forge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.5/forge-26.1.2-64.1.5-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-26.1.2-64.1.5-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.2 avec Forge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[Forge] Minecraft 26.2",
+      "category": "mc-forge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.5/forge-26.2-65.1.5-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-26.2-65.1.5-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.2 avec Forge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[Forge] Minecraft 26.2",
+      "category": "mc-forge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.5/forge-26.2-65.1.5-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-26.2-65.1.5-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.3 avec Forge : installation rapide du serveur et prise en charge des mods sous Windows.",
+      "title": "[Forge] Minecraft 26.3",
+      "category": "mc-forge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.0/forge-26.3-66.1.0-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-26.3-66.1.0-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.1.2 avec Forge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[Forge] Minecraft 26.1.2",
+      "category": "mc-forge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.5/forge-26.1.2-64.1.5-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-26.1.2-64.1.5-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.1 avec Purpur : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PurpurMC] Minecraft 1.21.1",
+      "category": "mc-purpur",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "51MB",
+      "remark": "Minecraft Purpur",
+      "targetLink": "https://api.purpurmc.org/v2/purpur/1.21.1/2329/download?file=purpur-1.21.1-2329.jar",
+      "author": "purpurmc.org",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/purpur",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar download nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.4 avec Purpur : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PurpurMC] Minecraft 1.21.4",
+      "category": "mc-purpur",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "52MB",
+      "remark": "Minecraft Purpur",
+      "targetLink": "https://api.purpurmc.org/v2/purpur/1.21.4/2416/download?file=purpur-1.21.4-2416.jar",
+      "author": "purpurmc.org",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/purpur",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar download nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.8 avec Purpur : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PurpurMC] Minecraft 1.21.8",
+      "category": "mc-purpur",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "53MB",
+      "remark": "Minecraft Purpur",
+      "targetLink": "https://api.purpurmc.org/v2/purpur/1.21.8/2497/download?file=purpur-1.21.8-2497.jar",
+      "author": "purpurmc.org",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/purpur",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar download nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.10 avec Purpur : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PurpurMC] Minecraft 1.21.10",
+      "category": "mc-purpur",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "55MB",
+      "remark": "Minecraft Purpur",
+      "targetLink": "https://api.purpurmc.org/v2/purpur/1.21.10/2535/download?file=purpur-1.21.10-2535.jar",
+      "author": "purpurmc.org",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/purpur",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar download nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 1.21.11 avec Purpur : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PurpurMC] Minecraft 1.21.11",
+      "category": "mc-purpur",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "55MB",
+      "remark": "Minecraft Purpur",
+      "targetLink": "https://api.purpurmc.org/v2/purpur/1.21.11/2568/download?file=purpur-1.21.11-2568.jar",
+      "author": "purpurmc.org",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/purpur",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar download nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.1.2 avec Purpur : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PurpurMC] Minecraft 26.1.2",
+      "category": "mc-purpur",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "53MB",
+      "remark": "Minecraft Purpur",
+      "targetLink": "https://api.purpurmc.org/v2/purpur/26.1.2/2592/download?file=purpur-26.1.2-2592.jar",
+      "author": "purpurmc.org",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/purpur",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar download nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.2 avec Purpur : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PurpurMC] Minecraft 26.2",
+      "category": "mc-purpur",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "64MB",
+      "remark": "Minecraft Purpur",
+      "targetLink": "https://api.purpurmc.org/v2/purpur/26.2/2633/download?file=purpur-26.2-2633.jar",
+      "author": "purpurmc.org",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/purpur",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar download nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "description": "Minecraft 26.3 avec Forge : installation rapide du serveur et prise en charge des mods sous Linux.",
+      "title": "[Forge] Minecraft 26.3",
+      "category": "mc-forge",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.0/forge-26.3-66.1.0-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk"
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-26.3-66.1.0-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "LoliaFRP-CLI",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Comprend un lanceur en ligne de commande frp développé en interne.",
+      "image": "https://download.nswrz.cn/tp/LoliaFRP.png",
+      "gameType": "frp",
+      "category": "Lolia_CLI",
+      "runtime": "Toutes les distributions Linux",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "author": "语千",
+      "tags": [
+        "LoliaFRP"
+      ],
+      "setupInfo": {
+        "startCommand": "bash start.sh",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": "curl -L -o start.sh https://github.nswrz.cn/https://github.com/yuqian114514/mcsm-frp-market-sh_bat/raw/refs/heads/master/lolia/start.sh"
+      }
+    },
+    {
+      "title": "Go-frp_v0.69.1",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "L’image gofrp utilise par défaut le fichier de configuration frpc.toml au démarrage.",
+      "image": "https://download.nswrz.cn/tp/go_frp.png",
+      "gameType": "frp",
+      "category": "gofrp",
+      "runtime": "Toutes les distributions Linux",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/gofrp/Linux/v0.69.1/gofrp.zip",
+      "author": "语千",
+      "tags": [
+        "gofrp"
+      ],
+      "setupInfo": {
+        "startCommand": "./frpc -c frpc.toml",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "OpenFRP-Frpc",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Lanceur OpenFRP-Frpc.",
+      "image": "https://console.openfrp.net/static/ico/favicon-D8vC0yBi.ico",
+      "gameType": "frp",
+      "category": "OpenFRP_Frpc",
+      "runtime": "Toutes les distributions Linux",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/openfrp/Linux/frpc_openfrp_linux_amd64.zip",
+      "author": "语千",
+      "tags": [
+        "OpenFRP-Frpc"
+      ],
+      "setupInfo": {
+        "startCommand": "./frpc_linux_amd64",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "Go-frp_v0.69.0",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "L’image gofrp utilise par défaut le fichier de configuration frpc.toml au démarrage.",
+      "image": "https://download.nswrz.cn/tp/go_frp.png",
+      "gameType": "frp",
+      "category": "gofrp",
+      "runtime": "64 bits",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/gofrp/Windows/0.69.0/frp_0.69.0_windows_amd64.zip",
+      "author": "语千",
+      "tags": [
+        "gofrp"
+      ],
+      "setupInfo": {
+        "startCommand": "frpc.exe -c frpc.toml",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "Nrtun-frpc",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Rendez-vous sur le site officiel de nrtun pour obtenir le fichier de configuration, puis modifiez config.toml.",
+      "image": "https://i.uz0.xyz/nrtun/logo.png",
+      "gameType": "frp",
+      "category": "nrtun_Frpc",
+      "runtime": "64 bits",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/nrtun/Windows/nrtun_cli_Windows_amd64.zip",
+      "author": "语千",
+      "tags": [
+        "nrtun-Frpc"
+      ],
+      "setupInfo": {
+        "startCommand": "nrtun_cli_windows_amd64.exe4 -config config.toml",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "Nrtun-frpc",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Rendez-vous sur le site officiel de nrtun pour obtenir le fichier de configuration, puis modifiez config.toml.",
+      "image": "https://i.uz0.xyz/nrtun/logo.png",
+      "gameType": "frp",
+      "category": "nrtun_Frpc",
+      "runtime": "Toutes les distributions Linux",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/nrtun/Linux/nrtun_cli_linux_amd64.zip",
+      "author": "语千",
+      "tags": [
+        "nrtun-Frpc"
+      ],
+      "setupInfo": {
+        "startCommand": "./nrtun_cli_linux_amd64 -config config.toml",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "LoCyan-Frp",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Rendez-vous sur le site officiel de LoCyan Frp pour obtenir votre jeton utilisateur et l’identifiant du tunnel, puis renseignez-les dans la commande de démarrage.",
+      "image": "https://www.locyanfrp.cn/favicon.ico",
+      "gameType": "frp",
+      "category": "LoCyan",
+      "runtime": "Toutes les distributions Linux",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/locyanfrp/Linux/frp_LoCyanFrp-0.62.1b4_linux_amd64.zip",
+      "author": "语千",
+      "tags": [
+        "LoCyan_Frp"
+      ],
+      "setupInfo": {
+        "startCommand": "./frpc -u <用户token> -t <隧道Id>",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "Mc5173-frpc",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Rendez-vous sur le site officiel de mc5173 pour obtenir le fichier de configuration, puis modifiez frpc.toml.",
+      "image": "https://frp.mc5173.cn/favicon.ico",
+      "gameType": "frp",
+      "category": "mc5173_Frpc",
+      "runtime": "64 bits",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://Download.nswrz.cn/frp/mc5173/Windows/mc5173_windows_amd64.zip ",
+      "author": "语千",
+      "tags": [
+        "mc5173-Frpc"
+      ],
+      "setupInfo": {
+        "startCommand": "frpc.exe -c frpc.toml",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "Mc5173-frpc",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Rendez-vous sur le site officiel de mc5173 pour obtenir le fichier de configuration, puis modifiez frpc.toml.",
+      "image": "https://frp.mc5173.cn/favicon.ico",
+      "gameType": "frp",
+      "category": "mc5173_Frpc",
+      "runtime": "Toutes les distributions Linux",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/mc5173/Linux/mc5173_frp_0.65.0_linux_amd64.zip",
+      "author": "语千",
+      "tags": [
+        "mc5173-Frpc"
+      ],
+      "setupInfo": {
+        "startCommand": "./frpc -c frpc.toml",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "HP PRO",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Rendez-vous sur le site officiel de HP PRO pour obtenir l’identifiant de l’appareil, puis renseignez-le dans la commande de démarrage.",
+      "image": "https://hpproxy.cn/logo.png",
+      "gameType": "frp",
+      "category": "hp_pro",
+      "runtime": "64 bits",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/hppro/Windows/hp-pro.zip",
+      "author": "语千",
+      "tags": [
+        "hp_pro"
+      ],
+      "setupInfo": {
+        "startCommand": "hp-pro.exe -deviceId=设备ID",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "LoliaFRP-CLI",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Comprend un lanceur en ligne de commande frp développé en interne.",
+      "image": "https://download.nswrz.cn/tp/LoliaFRP.png",
+      "gameType": "frp",
+      "category": "Lolia_CLI",
+      "runtime": "64 bits",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "author": "语千",
+      "tags": [
+        "LoliaFRP"
+      ],
+      "setupInfo": {
+        "startCommand": "powershell -NoProfile -ExecutionPolicy Bypass -File \"%SCRIPT_DIR%Start.ps1\"",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": "curl -L -o start.ps1 https://github.nswrz.cn/https://github.com/yuqian114514/mcsm-frp-market-sh_bat/raw/refs/heads/master/lolia/start.ps1"
+      }
+    },
+    {
+      "title": "HP PRO",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Rendez-vous sur le site officiel de HP PRO pour obtenir l’identifiant de l’appareil, puis renseignez-le dans la commande de démarrage.",
+      "image": "https://hpproxy.cn/logo.png",
+      "gameType": "frp",
+      "category": "hp_pro",
+      "runtime": "Toutes les distributions Linux",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/hppro/Linux/hp-pro-amd64.zip",
+      "author": "语千",
+      "tags": [
+        "hp_pro"
+      ],
+      "setupInfo": {
+        "startCommand": "./hp-client -deviceId=设备ID",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "StarryFrp",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Rendez-vous sur le site officiel de StarryFrp pour obtenir la clé d’accès et l’identifiant du tunnel, puis renseignez-les dans la commande de démarrage.",
+      "image": "https://frp.starryfrp.com/console/assets/download/launcher.png",
+      "gameType": "frp",
+      "category": "StarryFrp",
+      "runtime": "64 bits",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/StarryFrp/Windows/starryfrp_frpc.zip",
+      "author": "语千",
+      "tags": [
+        "StarryFrp"
+      ],
+      "setupInfo": {
+        "startCommand": "frpc.exe -f <您的访问密钥>:<隧道ID>",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "ME-Frp",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Rendez-vous sur le site officiel de ME-Frp pour obtenir la commande de démarrage.",
+      "image": "https://www.mefrp.com/favicon.svg",
+      "gameType": "frp",
+      "category": "mefrpc",
+      "runtime": "64 bits",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://drive.mcsl.com.cn/d/ME-Frp/Local/MEFrp-Core/0.67.0_20260302_f1907e56/mefrpc_windows_amd64_0.67.0_20260302_f1907e56.zip",
+      "author": "语千",
+      "tags": [
+        "ME-Frp"
+      ],
+      "setupInfo": {
+        "startCommand": "请前往ME-Frp官网获取启动命令启动",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "ME-Frp",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Rendez-vous sur le site officiel de ME-Frp pour obtenir la commande de démarrage.",
+      "image": "https://www.mefrp.com/favicon.svg",
+      "gameType": "frp",
+      "category": "mefrpc",
+      "runtime": "Toutes les distributions Linux",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/mefrp/Linux/mefrpc_linux_amd64_0.67.0_20260302_f1907e56.zip",
+      "author": "语千",
+      "tags": [
+        "ME-Frp"
+      ],
+      "setupInfo": {
+        "startCommand": "请前往ME-Frp官网获取启动命令启动",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "ChmlFrp-frpc",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Rendez-vous sur le site officiel de ChmlFrp pour obtenir le fichier de configuration, puis modifiez frpc.ini.",
+      "image": "https://panel.chmlfrp.net/favicon.ico",
+      "gameType": "frp",
+      "category": "ChmlFrp_Frpc",
+      "runtime": "64 bits",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "author": "语千",
+      "tags": [
+        "ChmlFrp-Frpc"
+      ],
+      "setupInfo": {
+        "startCommand": "powershell -NoProfile -ExecutionPolicy Bypass -File \"%SCRIPT_DIR%Start.ps1\\",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": "curl -L -o start.ps1 https://github.nswrz.cn/https://github.com/yuqian114514/mcsm-frp-market-sh_bat/raw/refs/heads/master/chmlfrp/start.ps1"
+      }
+    },
+    {
+      "title": "ChmlFrp-frpc",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Comprend un lanceur en ligne de commande frp développé en interne.",
+      "image": "https://panel.chmlfrp.net/favicon.ico",
+      "gameType": "frp",
+      "category": "ChmlFrp_Frpc",
+      "runtime": "Toutes les distributions Linux",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "author": "语千",
+      "tags": [
+        "ChmlFrp-Frpc"
+      ],
+      "setupInfo": {
+        "startCommand": "bash start.sh",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": "curl -L -o start.sh https://github.nswrz.cn/https://github.com/yuqian114514/mcsm-frp-market-sh_bat/raw/refs/heads/master/chmlfrp/start.sh"
+      }
+    },
+    {
+      "title": "Passnat-frpc",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Rendez-vous sur le site officiel de passnat pour obtenir le fichier de configuration, puis modifiez frpc.toml.",
+      "image": "https://doc.passnat.com/img/logo.svg",
+      "gameType": "frp",
+      "category": "passnat_Frpc",
+      "runtime": "64 bits",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/passnat/Windows/frpc_0.58.1_windows_amd64.zip",
+      "author": "语千",
+      "tags": [
+        "passnat-Frpc"
+      ],
+      "setupInfo": {
+        "startCommand": "frpc_0.58.1_windows_amd64.exe -c frpc.toml",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "Passnat-frpc",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Rendez-vous sur le site officiel de passnat pour obtenir le fichier de configuration, puis modifiez frpc.toml.",
+      "image": "https://doc.passnat.com/img/logo.svg",
+      "gameType": "frp",
+      "category": "passnat_Frpc",
+      "runtime": "Toutes les distributions Linux",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/passnat/Linux/passnat_frpc_0.58.1_linux_amd64.zip",
+      "author": "语千",
+      "tags": [
+        "passnat-Frpc"
+      ],
+      "setupInfo": {
+        "startCommand": "./frpc -c frpc.toml",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "OpenFRP-Frpc",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Rendez-vous sur le site officiel d’OpenFRP pour obtenir votre clé utilisateur et l’identifiant du tunnel, puis renseignez-les dans la commande de démarrage.",
+      "image": "https://console.openfrp.net/static/ico/favicon-D8vC0yBi.ico",
+      "gameType": "frp",
+      "category": "OpenFRP_Frpc",
+      "runtime": "64 bits",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://staticassets.naids.com/client/OF_0.68.0_37f78258_260326/frpc_windows_amd64.zip",
+      "author": "语千",
+      "tags": [
+        "OpenFRP-Frpc"
+      ],
+      "setupInfo": {
+        "startCommand": "frpc_windows_amd64.exe -u <用户密钥> -p <隧道id>",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "StarryFrp",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Rendez-vous sur le site officiel de StarryFrp pour obtenir la clé d’accès et l’identifiant du tunnel, puis renseignez-les dans la commande de démarrage.",
+      "image": "https://frp.starryfrp.com/console/assets/download/launcher.png",
+      "gameType": "frp",
+      "category": "StarryFrp",
+      "runtime": "Toutes les distributions Linux",
+      "hardware": "Aucun prérequis particulier",
+      "size": "30MB",
+      "targetLink": "https://download.nswrz.cn/frp/StarryFrp/Linux/StarryFrp_frpc_linux_amd64.zip",
+      "author": "语千",
+      "tags": [
+        "StarryFrp"
+      ],
+      "setupInfo": {
+        "startCommand": "./frpc -f <您的访问密钥>:<隧道ID>",
+        "stopCommand": "^c",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "type": "universal",
+        "tag": [],
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": ""
+      }
+    },
+    {
+      "title": "Sons of the Forest — serveur",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "serveur de Sons of the Forest pour Windows.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "remark": "Autorisez les ports UDP 8766, 27016 et 9700 dans le pare-feu.",
+      "gameType": "Sons Of The Forest",
+      "category": "Dernière version",
+      "runtime": "Windows 10+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "3.5GB",
+      "targetLink": "",
+      "author": "mmyddd",
+      "tags": [
+        "Usage personnel uniquement",
+        "Version Windows"
+      ],
+      "setupInfo": {
+        "tag": [
+          "SonsOfTheForest"
+        ],
+        "type": "steam/universal",
+        "startCommand": "echo|set /p=\"1326470\" > steam_appid.txt & set SteamAppId=1326470 && set SteamGameId=1326470 && SonsOfTheForestDS.exe -userdatapath \"{mcsm_workspace}/userdata\" | consoleparser -colorize",
+        "stopCommand": "^C",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 2465200 +quit",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "SCP: Secret Laboratory — serveur",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "serveur SCP: Secret Laboratory pour Windows.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "remark": "Lors du premier démarrage, effectuez la configuration dans la console. Chemin de configuration du serveur : %APPDATA%/SCP Secret Laboratory/config/{port défini dans la console au démarrage}",
+      "gameType": "SCP: Secret Laboratory",
+      "category": "Dernière version",
+      "runtime": "Windows 10+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "1GB",
+      "targetLink": "",
+      "author": "mmyddd",
+      "tags": [
+        "Usage personnel uniquement",
+        "Version Windows"
+      ],
+      "setupInfo": {
+        "tag": [
+          "SCP秘密实验室"
+        ],
+        "type": "steam/universal",
+        "startCommand": "LocalAdmin.exe",
+        "stopCommand": "stop",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 996560 +quit",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "Serveur officiel Sons of the Forest",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "serveur Sons of the Forest pour Windows.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "remark": "Autorisez les ports UDP 8766, 27016 et 9700 dans le pare-feu.",
+      "gameType": "Sons Of The Forest",
+      "category": "Dernière version",
+      "runtime": "Windows 10+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "3.5GB",
+      "targetLink": "",
+      "author": "mmyddd",
+      "tags": [
+        "Version Windows"
+      ],
+      "setupInfo": {
+        "tag": [
+          "SonsOfTheForest"
+        ],
+        "type": "steam/universal",
+        "startCommand": "echo|set /p=\"1326470\" > steam_appid.txt & set SteamAppId=1326470 && set SteamGameId=1326470 && SonsOfTheForestDS.exe -userdatapath \"{mcsm_workspace}/userdata\" | consoleparser -colorize",
+        "stopCommand": "^C",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 2465200 +quit",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "OpenRA Red Alert — serveur",
+      "language": "fr_fr",
+      "description": "serveur dédié OpenRA Red Alert, exécuté dans Docker à l’aide de l’AppImage officielle d’OpenRA (release-20250330).",
+      "platform": "Linux",
+      "image": "https://raw.githubusercontent.com/OpenRA/OpenRA/release-20250330/packaging/artwork/ra_512x512.png",
+      "gameType": "OpenRA",
+      "runtime": "Linux x86_64",
+      "hardware": "Mémoire vive 1G+",
+      "size": "44MB",
+      "targetLink": "https://github.com/OpenRA/OpenRA/releases/download/release-20250330/OpenRA-Red-Alert-x86_64.AppImage",
+      "author": "zayfod",
+      "category": "Red Alert",
+      "remark": "Ajoutez Serveur.Password=... à la commande de démarrage pour définir un mot de passe, ou définissez Serveur.AdvertiseOnline=False pour ne pas apparaître dans la liste publique des serveurs.",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./squashfs-root/usr/lib/openra/OpenRA.Server Game.Mod=ra \"Server.Name={mcsm_instance_name}\" Server.ListenPort={mcsm_port1} Server.AdvertiseOnline=True Engine.SupportDir=support",
+        "stopCommand": "^C",
+        "updateCommand": "sh -c \"chmod +x OpenRA-Red-Alert-x86_64.AppImage && rm -rf squashfs-root && ./OpenRA-Red-Alert-x86_64.AppImage --appimage-extract > /dev/null && mkdir -p support\"",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "universal",
+        "tag": [
+          "OpenRA"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "docker": {
+          "image": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "updateCommandImage": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "ports": [
+            "{mcsm_port1}:{mcsm_port1}/tcp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "OpenRA Red Alert — serveur",
+      "language": "fr_fr",
+      "description": "serveur dédié OpenRA Red Alert, exécuté dans Docker à l’aide de l’AppImage officielle d’OpenRA (release-20250330).",
+      "platform": "Linux",
+      "image": "https://raw.githubusercontent.com/OpenRA/OpenRA/release-20250330/packaging/artwork/ra_512x512.png",
+      "gameType": "OpenRA",
+      "runtime": "Linux x86_64",
+      "hardware": "Mémoire vive 1G+",
+      "size": "44MB",
+      "targetLink": "https://github.com/OpenRA/OpenRA/releases/download/release-20250330/OpenRA-Red-Alert-x86_64.AppImage",
+      "author": "zayfod",
+      "category": "Red Alert",
+      "remark": "Ajoutez Serveur.Password=... à la commande de démarrage pour définir un mot de passe, ou définissez Serveur.AdvertiseOnline=False pour ne pas apparaître dans la liste publique des serveurs.",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./squashfs-root/usr/lib/openra/OpenRA.Server Game.Mod=ra \"Server.Name={mcsm_instance_name}\" Server.ListenPort={mcsm_port1} Server.AdvertiseOnline=True Engine.SupportDir=support",
+        "stopCommand": "^C",
+        "updateCommand": "sh -c \"chmod +x OpenRA-Red-Alert-x86_64.AppImage && rm -rf squashfs-root && ./OpenRA-Red-Alert-x86_64.AppImage --appimage-extract > /dev/null && mkdir -p support\"",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "universal",
+        "tag": [
+          "OpenRA"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "docker": {
+          "image": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "updateCommandImage": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "ports": [
+            "{mcsm_port1}:{mcsm_port1}/tcp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "OpenRA Tiberian Dawn — serveur",
+      "language": "fr_fr",
+      "description": "serveur dédié OpenRA Tiberian Dawn, exécuté dans Docker à l’aide de l’AppImage officielle d’OpenRA (release-20250330).",
+      "platform": "Linux",
+      "image": "https://raw.githubusercontent.com/OpenRA/OpenRA/release-20250330/packaging/artwork/cnc_512x512.png",
+      "gameType": "OpenRA",
+      "runtime": "Linux x86_64",
+      "hardware": "Mémoire vive 1G+",
+      "size": "55MB",
+      "targetLink": "https://github.com/OpenRA/OpenRA/releases/download/release-20250330/OpenRA-Tiberian-Dawn-x86_64.AppImage",
+      "author": "zayfod",
+      "category": "Tiberian Dawn",
+      "remark": "Ajoutez Serveur.Password=... à la commande de démarrage pour définir un mot de passe, ou définissez Serveur.AdvertiseOnline=False pour ne pas apparaître dans la liste publique des serveurs.",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./squashfs-root/usr/lib/openra/OpenRA.Server Game.Mod=cnc \"Server.Name={mcsm_instance_name}\" Server.ListenPort={mcsm_port1} Server.AdvertiseOnline=True Engine.SupportDir=support",
+        "stopCommand": "^C",
+        "updateCommand": "sh -c \"chmod +x OpenRA-Tiberian-Dawn-x86_64.AppImage && rm -rf squashfs-root && ./OpenRA-Tiberian-Dawn-x86_64.AppImage --appimage-extract > /dev/null && mkdir -p support\"",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "universal",
+        "tag": [
+          "OpenRA"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "docker": {
+          "image": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "updateCommandImage": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "ports": [
+            "{mcsm_port1}:{mcsm_port1}/tcp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "OpenRA Tiberian Dawn — serveur",
+      "language": "fr_fr",
+      "description": "serveur dédié OpenRA Tiberian Dawn, exécuté dans Docker à l’aide de l’AppImage officielle d’OpenRA (release-20250330).",
+      "platform": "Linux",
+      "image": "https://raw.githubusercontent.com/OpenRA/OpenRA/release-20250330/packaging/artwork/cnc_512x512.png",
+      "gameType": "OpenRA",
+      "runtime": "Linux x86_64",
+      "hardware": "Mémoire vive 1G+",
+      "size": "55MB",
+      "targetLink": "https://github.com/OpenRA/OpenRA/releases/download/release-20250330/OpenRA-Tiberian-Dawn-x86_64.AppImage",
+      "author": "zayfod",
+      "category": "Tiberian Dawn",
+      "remark": "Ajoutez Serveur.Password=... à la commande de démarrage pour définir un mot de passe, ou définissez Serveur.AdvertiseOnline=False pour ne pas apparaître dans la liste publique des serveurs.",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./squashfs-root/usr/lib/openra/OpenRA.Server Game.Mod=cnc \"Server.Name={mcsm_instance_name}\" Server.ListenPort={mcsm_port1} Server.AdvertiseOnline=True Engine.SupportDir=support",
+        "stopCommand": "^C",
+        "updateCommand": "sh -c \"chmod +x OpenRA-Tiberian-Dawn-x86_64.AppImage && rm -rf squashfs-root && ./OpenRA-Tiberian-Dawn-x86_64.AppImage --appimage-extract > /dev/null && mkdir -p support\"",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "universal",
+        "tag": [
+          "OpenRA"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "docker": {
+          "image": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "updateCommandImage": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "ports": [
+            "{mcsm_port1}:{mcsm_port1}/tcp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "platform": "Linux",
+      "language": "fr_fr",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "Hytale",
+      "description": "Installation rapide d’un serveur Hytale avec prise en charge des mods.",
+      "title": "Hytale — serveur",
+      "category": "hytale",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "targetLink": "https://github.com/SkyKingPX/Hytale-Server-Installer/releases/download/1.0.0/hytale-server-installer-linux-mcsm.zip",
+      "author": "SkyKing_PX",
+      "setupInfo": {
+        "type": "hytale",
+        "startCommand": "java -Xms2G -Xmx4G -XX:AOTCache=HytaleServer.aot -jar HytaleServer.jar --assets Assets.zip",
+        "stopCommand": "stop",
+        "updateCommand": "sudo ./hytale-server-installer-linux",
+        "ie": "UTF-8",
+        "oe": "UTF-8"
+      }
+    },
+    {
+      "platform": "Windows",
+      "language": "fr_fr",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "Hytale",
+      "description": "Installation rapide d’un serveur Hytale avec prise en charge des mods.",
+      "title": "Hytale — serveur",
+      "category": "hytale",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "targetLink": "https://github.com/SkyKingPX/Hytale-Server-Installer/releases/download/1.0.0/hytale-server-installer-win-mcsm.zip",
+      "author": "SkyKing_PX",
+      "setupInfo": {
+        "type": "hytale",
+        "startCommand": "java -Xms2G -Xmx4G -XX:AOTCache=HytaleServer.aot -jar HytaleServer.jar --assets Assets.zip",
+        "stopCommand": "stop",
+        "updateCommand": ".\\hytale-server-installer-win.exe",
+        "ie": "UTF-8",
+        "oe": "UTF-8"
+      }
+    },
+    {
+      "language": "fr_fr",
+      "description": "serveur Terraria avec le plugin TShock.",
+      "title": "Terraria_windows_x86",
+      "category": "Dernière version",
+      "runtime": ".NET 6+",
+      "hardware": "Mémoire vive 1G",
+      "targetLink": "https://github.com/Pryaxis/TShock/releases/download/v5.2.4/TShock-5.2.4-for-Terraria-1.4.4.9-win-amd64-Release.zip",
+      "author": "Dawn3901",
+      "setupInfo": {
+        "startCommand": "TShock.Server.exe",
+        "stopCommand": "stop",
+        "ie": "UTF-8",
+        "oe": "UTF-8",
+        "createDatetime": 1767005798835,
+        "lastDatetime": 0,
+        "type": "universal",
+        "tag": [],
+        "endTime": 0,
+        "fileCode": "UTF-8",
+        "processType": "general",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 380870 +quit",
+        "actionCommandList": [],
+        "crlf": 1,
+        "category": 0,
+        "enableRcon": false,
+        "terminalOption": {
+          "haveColor": true,
+          "pty": false,
+          "ptyWindowCol": 164,
+          "ptyWindowRow": 40
+        },
+        "eventTask": {
+          "autoStart": false,
+          "autoRestart": false,
+          "autoRestartMaxTimes": 3,
+          "ignore": false
+        },
+        "docker": {
+          "ports": [],
+          "extraVolumes": [],
+          "networkMode": "bridge",
+          "networkAliases": [],
+          "workingDir": "/data",
+          "env": [],
+          "changeWorkdir": true
+        },
+        "pingConfig": {
+          "type": 1
+        },
+        "extraServiceConfig": {}
+      },
+      "gameType": "Terraria",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg?t=1666290860",
+      "platform": "Windows",
+      "tags": [
+        "TShock",
+        "Terraria"
+      ],
+      "isSummary": false
+    },
+    {
+      "title": "Factorio — serveur",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Démarrage rapide d’un serveur Factorio avec une image Docker tierce.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "Factorio",
+      "category": "Dernière version",
+      "runtime": "Windows/Linux",
+      "hardware": "X86_64, Mémoire vive 4G+",
+      "size": "",
+      "targetLink": "",
+      "author": "TPing",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./bin/x64/factorio --start-server-load-latest",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 427520 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Factorio"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:34197/udp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "Rust — serveur",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Démarrage rapide d’un serveur Rust avec une image Docker tierce.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "Rust",
+      "category": "Dernière version",
+      "runtime": "Windows/Linux",
+      "hardware": "Plateforme Intel Core, mémoire vive de 16 Go ou plus",
+      "size": "",
+      "targetLink": "",
+      "author": "南赛",
+      "tags": [
+        "Location commerciale autorisée",
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./RustDedicated -batchmode -nographics +server.port 28015 +rcon.port 28016",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 258550 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Rust"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:28015/udp",
+            "{mcsm_port2}:28016/udp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "ARK: Survival Ascended — serveur",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Utilisez SteamCMD pour installer et exécuter un serveur dédié ARK: Survival Ascended.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "ARK: Survival Ascended",
+      "category": "Dernière version",
+      "runtime": "Windows 10/11 64-bit",
+      "hardware": "Mémoire vive 16G+, SSD",
+      "size": "",
+      "remark": "Autorisez les ports UDP 7777, 7778 et 27015 dans le pare-feu !",
+      "targetLink": "",
+      "author": "CollinHerber",
+      "tags": [
+        "Version Windows"
+      ],
+      "setupInfo": {
+        "startCommand": ".\\ShooterGame\\Binaries\\Win64\\ArkAscendedServer.exe TheIsland_WP?listen?SessionName=MCSManager?Port=7777?QueryPort=27015?MaxPlayers=70 -NoBattlEye -server -log",
+        "stopCommand": "^C",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 2430930 validate +quit",
+        "ie": "utf-8",
+        "oe": "utf-8",
+        "type": "steam/universal",
+        "tag": [
+          "ARK: Survival Ascended"
+        ],
+        "fileCode": "utf8"
+      }
+    },
+    {
+      "title": "ARK: Survival Ascended — serveur",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Utilisez SteamCMD pour installer et exécuter un serveur dédié ARK: Survival Ascended. Autorisez les ports UDP 7777, 7778 et 27015 dans le pare-feu !",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "gameType": "ARK: Survival Ascended",
+      "category": "Dernière version",
+      "runtime": "Windows 10/11 64-bit",
+      "hardware": "Mémoire vive 16G+, SSD",
+      "size": "",
+      "targetLink": "",
+      "author": "CollinHerber",
+      "tags": [
+        "Version Windows"
+      ],
+      "setupInfo": {
+        "startCommand": ".\\ShooterGame\\Binaries\\Win64\\ArkAscendedServer.exe TheIsland_WP?listen?SessionName=MCSManager?Port=7777?QueryPort=27015?MaxPlayers=70 -NoBattlEye -server -log",
+        "stopCommand": "^C",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 2430930 validate +quit",
+        "ie": "utf-8",
+        "oe": "utf-8",
+        "type": "steam/universal",
+        "tag": [
+          "ARK: Survival Ascended"
+        ],
+        "fileCode": "utf8"
+      }
+    },
+    {
+      "title": "Serveur officiel de Squad",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Démarrage rapide d’un serveur Squad avec l’image Docker officielle.",
+      "image": "http://mcsmanager.com/package-images/squad.jpg",
+      "gameType": "Squad",
+      "category": "Dernière version",
+      "runtime": "Linux",
+      "hardware": "Plateforme Intel Core, mémoire vive de 8 Go ou plus",
+      "size": "",
+      "targetLink": "",
+      "author": "南赛",
+      "tags": [
+        "Location commerciale autorisée",
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./SquadGameServer.sh",
+        "stopCommand": "^C",
+        "updateCommand": "/home/steam/steamcmd/steamcmd.sh -net_ipv4 +force_install_dir \"/data\" +login anonymous \"+app_update 403240 validate\" +quit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Squad"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "runAs": "steam",
+        "docker": {
+          "image": "githubyumao/steam-game-runtime:latest",
+          "updateCommandImage": "githubyumao/steam-game-runtime:latest",
+          "ports": [
+            "{mcsm_port1}:7787/udp",
+            "{mcsm_port2}:15000/udp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "title": "SCUM — serveur",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Installation rapide d’un serveur SCUM sous Windows.",
+      "image": "http://mcsmanager.com/package-images/scum.jpeg",
+      "gameType": "SCUM",
+      "category": "Dernière version",
+      "runtime": "Windows Serveur",
+      "hardware": "Plateforme Intel Core, Mémoire vive 8G+",
+      "size": "20GB",
+      "author": "NanSai",
+      "tags": [
+        "Incompatible with panel"
+      ],
+      "remark": "Visual C++ doit être installé.",
+      "targetLink": "",
+      "setupInfo": {
+        "type": "steam/universal",
+        "startCommand": "\"SCUM/Binaries/Win64/SCUMServer.exe\" -port=7779 -log",
+        "stopCommand": "^C",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 3792580 validate +quit",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "SCUM — serveur",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Installation rapide d’un serveur SCUM sous Windows.",
+      "image": "http://mcsmanager.com/package-images/scum.jpeg",
+      "gameType": "SCUM",
+      "category": "Dernière version",
+      "runtime": "Windows Serveur",
+      "hardware": "Plateforme Intel Core, mémoire vive de 8 Go ou plus",
+      "size": "20GB",
+      "author": "南赛",
+      "tags": [
+        "Compatibilité partielle avec le panneau"
+      ],
+      "remark": "Visual C++ doit être installé pour pouvoir exécuter le serveur.",
+      "targetLink": "",
+      "setupInfo": {
+        "type": "steam/universal",
+        "startCommand": "\"SCUM/Binaries/Win64/SCUMServer.exe\" -port=7779 -log",
+        "stopCommand": "^C",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 3792580 validate +quit",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "Squad — serveur",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Installation rapide d’un serveur Squad sous Windows.",
+      "image": "http://mcsmanager.com/package-images/squad.jpg",
+      "gameType": "Squad",
+      "category": "Dernière version",
+      "runtime": "Windows Serveur",
+      "hardware": "Plateforme Intel Core, Mémoire vive 8G+",
+      "size": "20GB",
+      "author": "NanSai",
+      "tags": [
+        "Compatibilité partielle avec le panneau"
+      ],
+      "remark": "Visual C++ doit être installé.",
+      "targetLink": "",
+      "setupInfo": {
+        "type": "steam/universal",
+        "startCommand": "\"SquadGame/Binaries/Win64/SquadGameServer.exe\" Port=7787 QueryPort=15000 -log",
+        "stopCommand": "^C",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 403240 validate +quit",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "Serveur Squad",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "Installation rapide d’un serveur Squad sous Windows.",
+      "image": "http://mcsmanager.com/package-images/squad.jpg",
+      "gameType": "Squad",
+      "category": "Dernière version",
+      "runtime": "Windows",
+      "hardware": "Plateforme Intel Core, mémoire vive de 8 Go ou plus",
+      "size": "20GB",
+      "author": "南赛",
+      "tags": [
+        "Compatibilité partielle avec le panneau"
+      ],
+      "remark": "Visual C++ doit être installé pour pouvoir exécuter le serveur.",
+      "targetLink": "",
+      "setupInfo": {
+        "type": "steam/universal",
+        "startCommand": "\"SquadGame/Binaries/Win64/SquadGameServer.exe\" Port=7787 QueryPort=15000 -log",
+        "stopCommand": "^C",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 403240 validate +quit",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "Serveur EndStone MC",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Installation en un clic d’un serveur EndStone MC sous Linux avec l’image Docker officielle.",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "category": "Dernière version",
+      "runtime": "Ubuntu/Centos LTS",
+      "hardware": "Mémoire vive 2G+",
+      "size": "",
+      "targetLink": "",
+      "author": "EndStone",
+      "tags": [
+        "Location commerciale autorisée",
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "endstone -y -s .",
+        "stopCommand": "stop",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "minecraft/bedrock",
+        "tag": [
+          "bedrock"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "updateCommand": "",
+        "docker": {
+          "image": "endstone/endstone:latest",
+          "containerName": "endstone-server",
+          "ports": [
+            "{mcsm_port1}:19132/udp"
+          ],
+          "extraVolumes": [],
+          "workingDir": "",
+          "env": [],
+          "changeWorkdir": true
+        }
+      }
+    },
+    {
+      "title": "Serveur officiel SCP:SL",
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "serveur officiel SCP:SL pour Windows.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "remark": "Lors du premier démarrage, effectuez la configuration dans la console. Chemin de configuration du serveur : %APPDATA%/SCP Secret Laboratory/config/{port}",
+      "gameType": "SCP:SL",
+      "category": "Dernière version",
+      "runtime": "Windows 10+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "1GB",
+      "targetLink": "",
+      "author": "mmyddd",
+      "tags": [
+        "Version Windows"
+      ],
+      "setupInfo": {
+        "tag": [
+          "SCP:SL"
+        ],
+        "type": "steam/universal",
+        "startCommand": "LocalAdmin.exe",
+        "stopCommand": "stop",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 996560 +quit",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "SCP: Secret Laboratory — serveur",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "serveur SCP: Secret Laboratory pour Linux.",
+      "image": "http://mcsmanager.com/package-images/steam.jpg",
+      "remark": "Lors du premier démarrage, effectuez la configuration dans la console. Chemin de configuration du serveur : /home/{votre nom d’utilisateur}/.config/SCP Secret Laboratory/config/{port défini dans la console au démarrage}",
+      "gameType": "SCP: Secret Laboratory",
+      "category": "Dernière version",
+      "runtime": "Windows 10+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "1GB",
+      "targetLink": "",
+      "author": "mmyddd",
+      "tags": [
+        "Usage personnel uniquement",
+        "Version Linux"
+      ],
+      "setupInfo": {
+        "tag": [
+          "SCP秘密实验室"
+        ],
+        "type": "steam/universal",
+        "startCommand": "LocalAdmin",
+        "stopCommand": "stop",
+        "updateCommand": "{mcsm_steamcmd} +login anonymous +force_install_dir \"{mcsm_workspace}\" +app_update 996560 +quit",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "Serveur officiel Palworld",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Ce modèle utilise Docker pour l’installation. Docker doit être installé sur votre serveur Linux. Le mot de passe par défaut après l’installation est 123456. Pour le modifier, utilisez les variables d’environnement.",
+      "image": "http://mcsmanager.com/package-images/pal.webp",
+      "gameType": "Palworld",
+      "category": "Dernière version",
+      "runtime": "Ubuntu/Centos LTS",
+      "hardware": "Mémoire vive 8G+",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "stopCommand": "stop",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Palworld"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "updateCommand": "",
+        "docker": {
+          "image": "kagurazakanyaa/palworld:latest",
+          "changeWorkdir": false,
+          "networkMode": "bridge",
+          "containerName": "palworld-server",
+          "workingDir": "/opt/palworld/Pal/Saved",
+          "ports": [
+            "{mcsm_port1}:8211/tcp",
+            "{mcsm_port2}:25575/tcp"
+          ],
+          "env": [
+            "SERVER_NAME=Private PalWorld Server",
+            "SERVER_DESC=Private PalWorld Server",
+            "ADMIN_PASSWORD=123456"
+          ]
+        }
+      }
+    },
+    {
+      "language": "fr_fr",
+      "platform": "Windows",
+      "description": "serveur Minecraft Forge 1.20.1 avec prise en charge des mods Forge !",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "title": "[Forge] Minecraft 1.20.1 — édition Java (prise en charge des mods)",
+      "category": "mc-forge",
+      "runtime": "Java 17+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.23/forge-1.20.1-47.4.23-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:17-jdk",
+        "updateCommandImage": "eclipse-temurin:17-jdk",
+        "workingDir": "/data",
+        "changeWorkdir": true
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": ".\\run.bat",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.20.1-47.4.23-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "serveur Minecraft Forge 1.20.1 avec prise en charge des mods Forge !",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "title": "[Forge] Minecraft 1.20.1 — édition Java (prise en charge des mods)",
+      "category": "mc-forge",
+      "runtime": "Java 17+",
+      "hardware": "Mémoire vive 8G+",
+      "size": "7MB",
+      "remark": "Minecraft Forge",
+      "targetLink": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.3.33/forge-1.20.1-47.3.33-installer.jar",
+      "author": "minecraftforge.net",
+      "dockerOptional": {
+        "image": "eclipse-temurin:17-jdk",
+        "updateCommandImage": "eclipse-temurin:17-jdk",
+        "workingDir": "/data",
+        "changeWorkdir": true
+      },
+      "setupInfo": {
+        "type": "minecraft/java/forge",
+        "startCommand": "sh ./run.sh",
+        "stopCommand": "stop",
+        "updateCommand": "java -jar forge-1.20.1-47.3.33-installer.jar --installServer",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 1.21.8 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 1.21.8 Démarrage rapide du serveur",
+      "category": "mc-paper",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "100MB",
+      "remark": "Contient uniquement la version Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/8de7c52c3b02403503d16fac58003f1efef7dd7a0256786843927fa92ee57f1e/paper-1.21.8-60.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk",
+        "workingDir": "/data",
+        "changeWorkdir": true
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-1.21.8-60.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 1.21.10 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 1.21.10 Démarrage rapide du serveur",
+      "category": "mc-paper",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "100MB",
+      "remark": "Contient uniquement la version Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/158703f75a26f842ea656b3dc6d75bf3d1ec176b97a2c36384d0b80b3871af53/paper-1.21.10-130.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk",
+        "workingDir": "/data",
+        "changeWorkdir": true
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-1.21.10-130.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 1.21.11 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 1.21.11 Démarrage rapide du serveur",
+      "category": "mc-paper",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "100MB",
+      "remark": "Contient uniquement la version Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/5ffef465eeeb5f2a3c23a24419d97c51afd7dbb4923ff42df9a3f58bba1ccfba/paper-1.21.11-132.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk",
+        "workingDir": "/data",
+        "changeWorkdir": true
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-1.21.11-132.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 26.1.2 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 26.1.2 Démarrage rapide du serveur",
+      "category": "mc-paper",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "100MB",
+      "remark": "Contient uniquement la version Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/1d70b1dab9cf4a6de615209a536f3a45a2186240253c428213ce2188ab95e5f7/paper-26.1.2-74.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk",
+        "workingDir": "/data",
+        "changeWorkdir": true
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-26.1.2-74.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "Project Zomboid",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Installation rapide d’un serveur Project Zomboid sous Linux avec une image Docker tierce.",
+      "image": "http://mcsmanager.com/package-images/pz.jpg",
+      "gameType": "Zombie Survival",
+      "category": "Dernière version",
+      "runtime": "Ubuntu/Centos LTS",
+      "hardware": "Mémoire vive 8G+",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Location commerciale autorisée",
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "",
+        "stopCommand": "stop",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Project Zomboid"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "updateCommand": "",
+        "docker": {
+          "image": "renegademaster/zomboid-dedicated-server:latest",
+          "containerName": "zomboid-dedicated-server",
+          "ports": [
+            "{mcsm_port2}:16262/udp",
+            "{mcsm_port1}:16261/udp"
+          ],
+          "extraVolumes": [
+            "{mcsm_workspace}/ZomboidConfig|/home/steam/Zomboid",
+            "{mcsm_workspace}/ZomboidDedicatedServer|/home/steam/ZomboidDedicatedServer"
+          ],
+          "workingDir": "",
+          "env": [],
+          "changeWorkdir": false
+        }
+      }
+    },
+    {
+      "title": "Serveur officiel Palworld",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Ce modèle s’installe avec Docker, qui doit être installé sur le serveur Linux. Le mot de passe par défaut après l’installation est 123456. Pour le modifier, utilisez les variables d’environnement.",
+      "image": "http://mcsmanager.com/package-images/pal.webp",
+      "gameType": "Palworld",
+      "category": "Dernière version",
+      "runtime": "Ubuntu/Centos LTS",
+      "hardware": "Mémoire vive 8G+",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Location commerciale autorisée",
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "stopCommand": "stop",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/universal",
+        "tag": [
+          "Palworld"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "updateCommand": "",
+        "docker": {
+          "image": "kagurazakanyaa/palworld:latest",
+          "changeWorkdir": false,
+          "networkMode": "bridge",
+          "containerName": "palworld-server",
+          "workingDir": "/opt/palworld/Pal/Saved",
+          "ports": [
+            "{mcsm_port1}:8211/tcp",
+            "{mcsm_port2}:25575/tcp"
+          ],
+          "env": [
+            "SERVER_NAME=Private PalWorld Server",
+            "SERVER_DESC=Private PalWorld Server",
+            "ADMIN_PASSWORD=123456"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Serveur Terraria",
+      "language": "fr_fr",
+      "platform": "Linux",
+      "description": "Installation rapide d’un serveur Terraria sous Linux avec une image Docker tierce.",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg?t=1666290860",
+      "gameType": "Terraria",
+      "category": "Dernière version",
+      "runtime": "Ubuntu/Centos LTS",
+      "hardware": "Mémoire vive 8G+",
+      "size": "",
+      "targetLink": "",
+      "author": "MCSManager",
+      "tags": [
+        "Location commerciale autorisée",
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "",
+        "stopCommand": "exit",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "steam/terraria",
+        "tag": [
+          "terraria"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "updateCommand": "",
+        "docker": {
+          "image": "ryshe/terraria:latest",
+          "containerName": "terraria-server",
+          "ports": [
+            "{mcsm_port1}:7777/tcp"
+          ],
+          "extraVolumes": [],
+          "networkMode": "bridge",
+          "cpuUsage": 100,
+          "workingDir": "/root/.local/share/Terraria/Worlds",
+          "env": [],
+          "changeWorkdir": false
+        }
+      }
+    },
+    {
+      "language": "fr_fr",
+      "platform": "ALL",
+      "description": "Recommandé pour les petits et moyens serveurs en réseau. Version 1.20.4, installation rapide, avec des plugins essentiels tels qu’ESS, le verrouillage des coffres, l’annulation des actions et les boutiques de territoires.",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "gameType": "Minecraft",
+      "title": "[PaperMC] Minecraft 1.20.4",
+      "category": "mc-paper",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 6G+",
+      "size": "140MB",
+      "remark": "Prise en charge des plugins. 8 Go de mémoire vive minimum.",
+      "targetLink": "https://url.alww.top/mcsm/paper1.20.4.zip",
+      "author": "alongw.cn",
+      "dockerOptional": {
+        "image": "eclipse-temurin:17-jdk",
+        "updateCommandImage": "eclipse-temurin:17-jdk",
+        "workingDir": "/data",
+        "changeWorkdir": true
+      },
+      "setupInfo": {
+        "type": "minecraft/java",
+        "startCommand": "java -Xms6144M -Xmx6144M -jar server.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 26.2 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins Paper, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 26.2 Démarrage rapide du serveur",
+      "category": "mc-paper",
+      "runtime": "Java 25+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "100MB",
+      "remark": "Contient uniquement la version Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/3cce0a4922baf79bd8e1275ee5ff9f073f24675770e09b0d4be9442d513e7a6b/paper-26.2-134.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:25-jdk",
+        "updateCommandImage": "eclipse-temurin:25-jdk",
+        "workingDir": "/data",
+        "changeWorkdir": true
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-26.2-134.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "Serveur OpenRA Dune 2000",
+      "language": "fr_fr",
+      "description": "serveur dédié OpenRA Dune 2000, exécuté dans Docker à l’aide de l’AppImage officielle d’OpenRA (release-20250330).",
+      "platform": "Linux",
+      "image": "https://raw.githubusercontent.com/OpenRA/OpenRA/release-20250330/packaging/artwork/d2k_512x512.png",
+      "gameType": "OpenRA",
+      "runtime": "Linux x86_64",
+      "hardware": "Mémoire vive 1G+",
+      "size": "48MB",
+      "targetLink": "https://github.com/OpenRA/OpenRA/releases/download/release-20250330/OpenRA-Dune-2000-x86_64.AppImage",
+      "author": "zayfod",
+      "category": "Dune 2000",
+      "remark": "Ajoutez Serveur.Password=... à la commande de démarrage pour définir un mot de passe, ou définissez Serveur.AdvertiseOnline=False pour ne pas apparaître dans la liste publique des serveurs.",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./squashfs-root/usr/lib/openra/OpenRA.Server Game.Mod=d2k \"Server.Name={mcsm_instance_name}\" Server.ListenPort={mcsm_port1} Server.AdvertiseOnline=True Engine.SupportDir=support",
+        "stopCommand": "^C",
+        "updateCommand": "sh -c \"chmod +x OpenRA-Dune-2000-x86_64.AppImage && rm -rf squashfs-root && ./OpenRA-Dune-2000-x86_64.AppImage --appimage-extract > /dev/null && mkdir -p support\"",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "universal",
+        "tag": [
+          "OpenRA"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "docker": {
+          "image": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "updateCommandImage": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "ports": [
+            "{mcsm_port1}:{mcsm_port1}/tcp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    },
+    {
+      "platform": "ALL",
+      "language": "fr_fr",
+      "gameType": "Minecraft",
+      "image": "https://s4.imlazy.ink:233/img/screenshots/2021-08-19_14.52.11.png",
+      "description": "Minecraft 1.21.1 avec Paper : installation rapide, performances élevées et faible consommation de ressources. Prise en charge des plugins, mais pas des mods.",
+      "title": "[PaperMC] Minecraft 1.21.1 Démarrage rapide du serveur",
+      "category": "mc-paper",
+      "runtime": "Java 21+",
+      "hardware": "Mémoire vive 4G+",
+      "size": "100MB",
+      "remark": "Contient uniquement la version Paper",
+      "targetLink": "https://fill-data.papermc.io/v1/objects/39bd8c00b9e18de91dcabd3cc3dcfa5328685a53b7187a2f63280c22e2d287b9/paper-1.21.1-133.jar",
+      "author": "papermc.io",
+      "dockerOptional": {
+        "image": "eclipse-temurin:21-jdk",
+        "updateCommandImage": "eclipse-temurin:21-jdk",
+        "workingDir": "/data",
+        "changeWorkdir": true
+      },
+      "setupInfo": {
+        "type": "minecraft/java/paper",
+        "startCommand": "java -Xms4096M -Xmx4096M -jar paper-1.21.1-133.jar nogui",
+        "stopCommand": "stop",
+        "updateCommand": "",
+        "ie": "utf-8",
+        "oe": "utf-8"
+      }
+    },
+    {
+      "title": "OpenRA Dune 2000 — serveur",
+      "language": "fr_fr",
+      "description": "serveur dédié OpenRA Dune 2000, exécuté dans Docker à l’aide de l’AppImage officielle d’OpenRA (release-20250330).",
+      "platform": "Linux",
+      "image": "https://raw.githubusercontent.com/OpenRA/OpenRA/release-20250330/packaging/artwork/d2k_512x512.png",
+      "gameType": "OpenRA",
+      "runtime": "Linux x86_64",
+      "hardware": "Mémoire vive 1G+",
+      "size": "48MB",
+      "targetLink": "https://github.com/OpenRA/OpenRA/releases/download/release-20250330/OpenRA-Dune-2000-x86_64.AppImage",
+      "author": "zayfod",
+      "category": "Dune 2000",
+      "remark": "Ajoutez Serveur.Password=... à la commande de démarrage pour définir un mot de passe, ou définissez Serveur.AdvertiseOnline=False pour ne pas apparaître dans la liste publique des serveurs.",
+      "tags": [
+        "Version Docker"
+      ],
+      "setupInfo": {
+        "startCommand": "./squashfs-root/usr/lib/openra/OpenRA.Server Game.Mod=d2k \"Server.Name={mcsm_instance_name}\" Server.ListenPort={mcsm_port1} Server.AdvertiseOnline=True Engine.SupportDir=support",
+        "stopCommand": "^C",
+        "updateCommand": "sh -c \"chmod +x OpenRA-Dune-2000-x86_64.AppImage && rm -rf squashfs-root && ./OpenRA-Dune-2000-x86_64.AppImage --appimage-extract > /dev/null && mkdir -p support\"",
+        "ie": "utf8",
+        "oe": "utf8",
+        "type": "universal",
+        "tag": [
+          "OpenRA"
+        ],
+        "fileCode": "utf8",
+        "processType": "docker",
+        "docker": {
+          "image": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "updateCommandImage": "mcr.microsoft.com/dotnet/runtime-deps:8.0",
+          "ports": [
+            "{mcsm_port1}:{mcsm_port1}/tcp"
+          ],
+          "changeWorkdir": true,
+          "workingDir": "/data",
+          "env": [],
+          "extraVolumes": []
+        }
+      }
+    }
+  ]
+}
